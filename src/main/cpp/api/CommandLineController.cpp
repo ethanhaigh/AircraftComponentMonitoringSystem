@@ -77,18 +77,18 @@ void CommandLineController::addComponent()
     println("");
     println("Please specify a component ID");
     std::string id;
-    std::cin >> id;
+    std::getline(std::cin >> std::ws, id);
     println("");
     println("Please specify a component name");
     std::string name;
-    std::cin >> name;
+    std::getline(std::cin >> std::ws, name);
     println("");
     println("Please specify a component status from the following options:");
     println("Normal");
     println("Warning");
     println("Fault");
     std::string status;
-    std::cin >> status;
+    std::getline(std::cin >> std::ws, status);
     println("");
     println("Please specify a component type from the following options:");
     for (std::string type : monitor.getTypes())
@@ -96,7 +96,7 @@ void CommandLineController::addComponent()
         println(type);
     }
     std::string type;
-    std::cin >> type;
+    std::getline(std::cin >> std::ws, type);
     println("");
 
     std::string out = id + "," + name + "," + status + "," + type;
@@ -108,14 +108,14 @@ void CommandLineController::updateComponent()
     println("");
     println("Please specify a component ID");
     std::string id;
-    std::cin >> id;
+    std::getline(std::cin >> std::ws, id);
     println("");
     println("Please specify a component status from the following options:");
     println("Normal");
     println("Warning");
     println("Fault");
     std::string status;
-    std::cin >> status;
+    std::getline(std::cin >> std::ws, status);
     println("");
 
     std::string out = id + "," + status;
