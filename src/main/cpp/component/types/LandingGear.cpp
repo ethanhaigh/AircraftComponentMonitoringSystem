@@ -1,5 +1,6 @@
 #include "LandingGear.hpp"
 #include <sstream>
+#include <cmath>
 
 LandingGear::LandingGear(std::string id, std::string name, ComponentStatus status)
     : Component(id, name, status),
